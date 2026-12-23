@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**mehardeep-s/mehardeep-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computing Science Student | Technology Enthusiast**
 
-Here are some ideas to get you started:
+I'm Mehardeep Singh, a first-year Computing Science student at Douglas College pursuing an Associate of Science degree. I'm interested in technology, cybersecurity, and problem-solving, and I'm building my technical foundation through academic study and hands-on experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+- 🎓 Studying Computing Science at Douglas College.
+- 🔐 Interested in cybersecurity and software development.
+- 🖥️ Previous experience in IT support, PC assembly, troubleshooting, and hardware installation.
+- 🧩 Interested in understanding how technology works and solving practical problems.
+- 🌱 Continuously learning and exploring different areas of computing.
+
+### Background
+
+My experience also includes student leadership and community volunteering, where I've developed communication, organization, and teamwork skills.
+
+### Connect
+
+- [LinkedIn](https://www.linkedin.com/in/mehardeep-s/)
+
+---
+
+*Curiosity-driven. Always learning.*
